@@ -1,139 +1,149 @@
-# Momentum
+# 🚀 Momentum
 
 > **A web-based personal AI health assistant that turns raw fitness data into clear insights and timely alerts.**
 
-Momentum connects with **Google Fit**, visualizes your health trends, and sends browser notifications when something looks unusual, all without needing a mobile app.
+Momentum connects with **Google Fit**, visualizes health trends, and sends background notifications when something looks unusual — all **without requiring a mobile app**.
 
 ---
 
 ## 📌 Table of Contents
-
-* [Problem](#-problem)
-* [Solution](#-solution)
-* [Features](#-features)
-* [How It Works](#-how-it-works)
-* [Tech Stack](#-tech-stack)
-* [Setup](#-setup)
-* [Why Momentum](#-why-momentum)
-* [Future Scope](#-future-scope)
+- [Problem](#-problem)
+- [Solution](#-solution)
+- [Features](#-features)
+- [How It Works](#-how-it-works)
+- [Tech Stack](#-tech-stack)
+- [Setup](#️-setup)
+- [Why Momentum](#-why-momentum)
+- [Future Scope](#-future-scope)
 
 ---
 
 ## ❗ Problem
 
 Most fitness apps only show numbers.
-Steps, calories, heart rate, sleep — all separate and hard to interpret.
 
-Because of this:
+**Steps, calories, heart rate, sleep** — all shown separately and hard to understand.
 
-* Users don’t know what’s normal or abnormal
-* Important health trends are missed
-* Issues are noticed too late
-* Data feels useless unless constantly checked
+As a result:
+- Users don’t know what’s *normal* or *abnormal*
+- Important health patterns are missed
+- Problems are noticed too late
+- Data feels useless unless constantly checked
 
-Raw data alone doesn’t help people stay healthy.
+> Raw data alone does not help people stay healthy.
 
 ---
 
 ## 💡 Solution
 
-**Momentum** provides a **personal AI assistant** for health data.
+**Momentum** provides a **personal AI assistant** for fitness data.
 
 Instead of dumping numbers, Momentum:
+- Pulls real data from **Google Fit**
+- Understands daily and weekly activity patterns
+- Explains trends in **simple language**
+- Helps users notice unhealthy changes early
 
-* Pulls real data from Google Fit
-* Understands daily and weekly patterns
-* Explains trends in simple terms
-* Helps users notice unhealthy changes early
-
-> Momentum does **not** replace doctors or medical advice. It helps users understand their own data better.
+> ⚠️ Momentum does **not** provide medical advice.  
+> It focuses on awareness and early signals.
 
 ---
 
 ## ✨ Features
 
 ### 🔐 Google Authentication
-
-* Secure Google OAuth 2.0 login
-* No passwords stored
-* Session-based authentication
+- Secure **Google OAuth 2.0**
+- No passwords stored
+- Session-based authentication
 
 ### 📊 Health Dashboard
-
 Displays last **7 days** of:
+- Steps  
+- Calories burned  
+- Average heart rate  
+- Sleep data  
+- Height and weight  
 
-* Steps
-* Calories burned
-* Average heart rate
-* Sleep data
-* Height and weight
+Data is shown using clean charts and summaries.
+
+### 🧠 AI Fitness Chatbot — **Tom**
+Momentum includes an AI-powered fitness chatbot named **Tom**.
+
+Tom can:
+- Answer fitness-related questions
+- Explain activity summaries
+- Help users understand alerts and goal progress
+
+Example questions:
+- *How active was I this week?*
+- *Am I meeting my goals?*
+- *Why did I get this alert?*
+
+> Tom focuses only on fitness insights and does **not replace medical professionals**.
 
 ### 🧩 Smart Data Handling
+- Handles missing or zero values from Google Fit
+- Uses average-based estimation
+- Keeps graphs smooth and readable
 
-* Handles missing or zero values from Google Fit
-* Uses average-based estimation
-* Keeps graphs clean and readable
+### 🚨 Risk-Sensitive Alerts & Notifications
+- Browser push notifications
+- Works even when the site is closed
+- Powered by **Service Workers**
 
-### 🔔 Push Notifications
-
-* Browser-level push notifications
-* Works even when the site is closed
-* Implemented using Service Workers
+Alerts are sent when:
+- Unusual or risky activity patterns are detected
+- Daily or weekly activity goals are incomplete
 
 ### 🎨 Clean UI
-
-* Interactive charts using Chart.js
-* Simple, distraction-free design
-* Easy-to-read trends
+- Interactive charts using **Chart.js**
+- Simple, distraction-free layout
+- Easy-to-read trends
 
 ---
 
 ## 🔄 How It Works
 
-1. User logs in with Google
-2. Momentum requests permission to access Google Fit data
-3. Backend fetches fitness data from Google APIs
-4. Data is cleaned and processed on the server
-5. Frontend requests processed data
-6. Dashboard displays charts and stats
-7. Notifications are pushed when required
+1. User logs in with Google  
+2. Momentum requests permission to access Google Fit data  
+3. Backend fetches fitness data from Google APIs  
+4. Data is cleaned and processed on the server  
+5. Frontend requests processed data  
+6. Dashboard displays charts and summaries  
+7. **Tom explains insights and alerts**  
+8. **Risk-sensitive notifications are triggered**
 
 ---
 
 ## 🛠 Tech Stack
 
-**Frontend**
+### Frontend
+- HTML
+- CSS
+- JavaScript
+- Chart.js
 
-* HTML
-* CSS
-* JavaScript
-* Chart.js
+### Backend
+- Node.js
+- Express
+- Axios
+- express-session
 
-**Backend**
-
-* Node.js
-* Express
-* Axios
-* Express-session
-
-**APIs & Tools**
-
-* Google OAuth 2.0
-* Google Fit API
-* Google People API
-* Web Push API
-* Service Workers
+### APIs & Tools
+- Google OAuth 2.0
+- Google Fit API
+- Google People API
+- Web Push API
+- Service Workers
 
 ---
 
 ## ⚙️ Setup
 
 ### 1️⃣ Clone the Repository
-
 ```bash
 git clone <repo-url>
 cd momentum
-```
 
 ### 2️⃣ Install Dependencies
 
@@ -182,7 +192,7 @@ Open **[http://localhost:3000](http://localhost:3000)** in your browser.
 
 ---
 
-## 🏁 Hackathon Ready
+## 🏁 Momentum matters.
 
 * Real API integration
 * Fully working OAuth flow
